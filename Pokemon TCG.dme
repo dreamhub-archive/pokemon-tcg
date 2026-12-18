@@ -1,0 +1,30 @@
+// DM Environment file for Pokemon TCG.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "Base"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Cards.dm"
+#include "Collection.dm"
+#include "DeckBuilding.dm"
+#include "Packs.dm"
+#include "PlayTable.dm"
+#include "Pokemon TCG.dm"
+#include "Saving.dm"
+#include "Shops.dm"
+#include "Turf.dm"
+#include "Verbs.dm"
+#include "Skin.dmf"
+#include "Map.dmm"
+// END_INCLUDE
+
